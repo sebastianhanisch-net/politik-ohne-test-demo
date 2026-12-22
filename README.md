@@ -2,8 +2,6 @@
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-politik-ohne-test-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/politik-ohne-test-demo)
 
-*Hinweis: Die Live-Adresse gilt erst nach dem Deploy der App; bis dahin führt sie ins Leere.*
-
 Teil der Reihe „Offline-Reinforcement-Learning“: [Aus Logdaten lernen](https://github.com/sebastianhanisch-net/logdaten-lernen-demo), [Die Lücke in den Logdaten](https://github.com/sebastianhanisch-net/abdeckungsluecke-demo), [Misstrauen gegen Lücken](https://github.com/sebastianhanisch-net/pessimismus-offline-demo) und [Kopieren oder die Belohnung lesen?](https://github.com/sebastianhanisch-net/datenqualitaet-offline-demo).
 Das Vehikel ist ein Lagerroboter im Labyrinth; die Demo steht für sich. Verwandt: [Auswertung aus Logdaten: Off-Policy-Evaluation](https://sebastianhanisch-off-policy-demo.streamlit.app/) (vor allem eine Entscheidung je Fall, dazu ein Abschnitt über mehrere Wochen), [Dyna-Q](https://sebastianhanisch-dyna-q-demo.streamlit.app/) (Modell aus Erfahrung) und [Q-Learning](https://sebastianhanisch-q-learning-demo.streamlit.app/).
 
